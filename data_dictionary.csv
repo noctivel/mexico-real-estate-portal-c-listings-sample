@@ -1,0 +1,41 @@
+column,data_type,description,non_null_pct_full_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+operation_type,string,"Operation: Venta (sale), Renta (rent) or 'Venta y renta' (both). Read from the listing's title or, if the title does not say, its description. Empty when neither says. The collection software did not tell rents from sales, so its own label is not used.",84.38
+operation_type_method,string,Where operation_type was read from: 'title' or 'description' of the listing. Neither text is delivered.,84.38
+property_type,string,"Property type in a short common vocabulary (Casa, Casa en condominio, Departamento, Terreno, Local comercial, Oficina, Consultorio, Bodega / Nave industrial, Edificio, Rancho / Finca, Hotel, Plaza / Centro comercial). Taken from property_type_source when the title names a type, otherwise from property_type_collector.",99.93
+property_type_source,string,"Property type word that the listing's title uses (e.g. Penthouse, Lote). Empty when the title names none.",90.73
+property_type_collector,string,"Property type that Noctivel's collection software recorded for the listing (read from the page's structured data, title or text). It labelled many listings 'Casa' that the title says are something else.",99.25
+price_amount,float,Asking price (not a closing price) in price_currency. Left empty when the source's figure has 10 or more digits (see flag_price_removed).,97.56
+price_currency,string,"MXN or USD, as the collection software recorded it (it wrote MXN when the page declared no currency). Empty when there is no price. Prices are not converted.",97.56
+location_state,string,State normalized to the 32 federal entities (15 = 'Estado de México').,99.91
+location_municipality,string,"Municipality (or Mexico City borough), official name.",99.91
+location_municipality_code,string,Five-digit INEGI code: state code + municipality code.,99.91
+location_municipality_method,string,"How the municipality was assigned: 'source_name' (the source names the municipality, or a name that the alias table in the README of the full dataset places inside a single municipality of that state). Names are compared ignoring accents, case and punctuation; there is no approximate matching.",99.91
+location_neighborhood,string,"Colonia / neighborhood as the source names it, not normalized. Left empty when the value appears in fewer than 3 rows of the same state.",95.99
+latitude,float,Latitude as the source publishes it (not verified against the address).,61.03
+longitude,float,Longitude as the source publishes it (not verified against the address).,61.03
+bedrooms,integer,Bedrooms as the page shows them. 0 or blank is delivered empty. Empty in every row last read in January 2026. Left empty when the source's figure has 7 or more digits.,32.64
+bathrooms,float,"Full bathrooms plus 0.5 for each half bathroom, as the page shows them; rows read from 13 February 2026 on count full bathrooms only (on the 13th, only some). Empty in every row last read in January 2026. Left empty when the source's figure has 7 or more digits.",35.82
+parking_spaces,integer,Parking spaces. 0 or blank in the source is delivered empty (none or not stated). Left empty when the source's figure has 7 or more digits.,64.58
+area_built_m2,float,"The page's main area field, in square metres (on land listings it usually carries the lot size). 0 or blank is delivered empty. Empty in every row last read in January 2026. Left empty when the source's figure has 10 or more digits.",41.43
+area_land_m2,float,"The page's plot area field, in square metres. 0 or blank is delivered empty. Empty in every row last read in January 2026. Left empty when the source's figure has 10 or more digits.",26.36
+construction_year,integer,Year of construction as the page shows it (see flag_year_anomaly).,41.94
+first_collected_at,datetime,"When Noctivel's software first saved the listing (local time, Mexico).",100
+collected_at,datetime,"When Noctivel's software last saved the listing (local time, Mexico). The values of the row are those of that read.",100
+flag_no_price,integer,1 when there is no price.,100
+flag_price_removed,integer,"1 when the source's price field held a figure of 10 or more digits, which was removed because it is not a credible price and may be a telephone number: price_amount and price_currency are empty on the row.",100
+flag_price_low,integer,"1 when the price is implausibly low for a total price (sale under MXN 50,000 or USD 2,500; rent, or operation not stated, under MXN 500 or USD 25): often a price per m² or a placeholder.",100
+flag_price_high,integer,"1 when the price is implausibly high: a rent over MXN 5 million or USD 250,000; a sale, or operation not stated, over USD 50 million, or of MXN 100 million (USD 5 million) or more for a house or apartment with less than 200 m² built.",100
+flag_operation_price_conflict,integer,"1 when the row says rent but the price is MXN 1,000,000 or more (or USD 50,000 or more): it may be a sale price.",100
+flag_type_conflict,integer,1 when property_type_source and property_type_collector point to different types.,100
+flag_area_anomaly,integer,"1 when an area is negative, under 5 m², or huge (built over 100,000 m², land over 10 million m²).",100
+flag_rooms_anomaly,integer,"1 when bedrooms, bathrooms or half bathrooms are negative, or over 50 on anything but a hotel or a building; or when parking spaces are negative, or over 50 on a house or apartment.",100
+flag_bedrooms_default,integer,"1 when a non-residential listing (land, office, shop, warehouse, building) carries bedrooms.",100
+flag_year_anomaly,integer,1 when construction_year is before 1850 or more than 5 years after the year the listing was collected.,100
+flag_no_coordinates,integer,1 when there are no coordinates.,100
+flag_coords_outside_mexico,integer,1 when the coordinates fall outside Mexico's bounding box.,100
+flag_coords_repeated,integer,1 when 10 or more listings of the full file share exactly the same coordinates (a development or a default map point).,100
+flag_state_unresolved,integer,1 when the published state is empty or is not one of the 32 entities.,100
+flag_development_page,integer,1 when the row comes from a development page (a project with several units) instead of the listing of a single property.,100
+flag_basic_record,integer,"1 on rows last read in January 2026, when the collection software did not read bedrooms, bathrooms, built area or land area: those fields are empty because they were not read.",100
+flag_repeated_content,integer,"1 when an earlier row has the same operation, type, price, areas, rooms, municipality, neighborhood and description (the description is not delivered). No row is deleted.",100

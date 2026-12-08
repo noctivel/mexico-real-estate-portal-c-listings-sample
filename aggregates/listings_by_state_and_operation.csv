@@ -1,0 +1,131 @@
+state_code,state,operation_type,listings
+01,Aguascalientes,Venta,2779
+01,Aguascalientes,Not stated,682
+01,Aguascalientes,Renta,291
+01,Aguascalientes,Venta y renta,22
+02,Baja California,Venta,4489
+02,Baja California,Not stated,1083
+02,Baja California,Renta,956
+02,Baja California,Venta y renta,15
+03,Baja California Sur,Venta,1081
+03,Baja California Sur,Not stated,616
+03,Baja California Sur,Renta,208
+03,Baja California Sur,Venta y renta,1
+04,Campeche,Venta,747
+04,Campeche,Renta,245
+04,Campeche,Not stated,212
+04,Campeche,Venta y renta,24
+05,Coahuila,Venta,3110
+05,Coahuila,Renta,459
+05,Coahuila,Not stated,388
+05,Coahuila,Venta y renta,19
+06,Colima,Venta,1317
+06,Colima,Not stated,311
+06,Colima,Renta,22
+06,Colima,Venta y renta,6
+07,Chiapas,Venta,842
+07,Chiapas,Not stated,122
+07,Chiapas,Renta,14
+07,Chiapas,Venta y renta,2
+08,Chihuahua,Venta,2999
+08,Chihuahua,Not stated,708
+08,Chihuahua,Renta,366
+08,Chihuahua,Venta y renta,39
+09,Ciudad de México,Venta,48438
+09,Ciudad de México,Renta,11309
+09,Ciudad de México,Not stated,11026
+09,Ciudad de México,Venta y renta,426
+10,Durango,Venta,619
+10,Durango,Not stated,77
+10,Durango,Renta,10
+11,Guanajuato,Venta,6254
+11,Guanajuato,Not stated,1438
+11,Guanajuato,Renta,739
+11,Guanajuato,Venta y renta,66
+12,Guerrero,Venta,2891
+12,Guerrero,Not stated,921
+12,Guerrero,Renta,219
+12,Guerrero,Venta y renta,18
+13,Hidalgo,Venta,2933
+13,Hidalgo,Not stated,897
+13,Hidalgo,Renta,187
+13,Hidalgo,Venta y renta,28
+14,Jalisco,Venta,18286
+14,Jalisco,Not stated,4130
+14,Jalisco,Renta,2257
+14,Jalisco,Venta y renta,143
+15,Estado de México,Venta,26108
+15,Estado de México,Not stated,6305
+15,Estado de México,Renta,4261
+15,Estado de México,Venta y renta,365
+16,Michoacán,Venta,6076
+16,Michoacán,Not stated,887
+16,Michoacán,Renta,354
+16,Michoacán,Venta y renta,28
+17,Morelos,Venta,6919
+17,Morelos,Not stated,3058
+17,Morelos,Renta,662
+17,Morelos,Venta y renta,73
+18,Nayarit,Venta,1712
+18,Nayarit,Not stated,562
+18,Nayarit,Renta,70
+18,Nayarit,Venta y renta,6
+19,Nuevo León,Venta,21967
+19,Nuevo León,Renta,7893
+19,Nuevo León,Not stated,3830
+19,Nuevo León,Venta y renta,261
+20,Oaxaca,Venta,1348
+20,Oaxaca,Not stated,802
+20,Oaxaca,Renta,61
+20,Oaxaca,Venta y renta,4
+21,Puebla,Venta,11710
+21,Puebla,Renta,2099
+21,Puebla,Not stated,1586
+21,Puebla,Venta y renta,99
+22,Querétaro,Venta,18768
+22,Querétaro,Not stated,3773
+22,Querétaro,Renta,3459
+22,Querétaro,Venta y renta,238
+23,Quintana Roo,Venta,14945
+23,Quintana Roo,Not stated,3787
+23,Quintana Roo,Renta,1436
+23,Quintana Roo,Venta y renta,158
+24,San Luis Potosí,Venta,5185
+24,San Luis Potosí,Not stated,956
+24,San Luis Potosí,Renta,854
+24,San Luis Potosí,Venta y renta,24
+25,Sinaloa,Venta,3198
+25,Sinaloa,Renta,697
+25,Sinaloa,Not stated,421
+25,Sinaloa,Venta y renta,87
+26,Sonora,Venta,3624
+26,Sonora,Renta,956
+26,Sonora,Not stated,457
+26,Sonora,Venta y renta,17
+27,Tabasco,Venta,448
+27,Tabasco,Not stated,84
+27,Tabasco,Renta,55
+28,Tamaulipas,Venta,1060
+28,Tamaulipas,Not stated,232
+28,Tamaulipas,Renta,50
+28,Tamaulipas,Venta y renta,10
+29,Tlaxcala,Venta,630
+29,Tlaxcala,Not stated,105
+29,Tlaxcala,Renta,29
+29,Tlaxcala,Venta y renta,8
+30,Veracruz,Venta,7666
+30,Veracruz,Not stated,1278
+30,Veracruz,Renta,633
+30,Veracruz,Venta y renta,65
+31,Yucatán,Venta,19383
+31,Yucatán,Not stated,3536
+31,Yucatán,Renta,2153
+31,Yucatán,Venta y renta,152
+32,Zacatecas,Venta,291
+32,Zacatecas,Not stated,25
+32,Zacatecas,Renta,13
+32,Zacatecas,Venta y renta,2
+,Not stated,Venta,202
+,Not stated,Renta,58
+,Not stated,Not stated,56
+,Not stated,Venta y renta,3
